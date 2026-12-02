@@ -30,9 +30,9 @@ Research on a diversity-guided optimization framework for deep generative molecu
 <p>
   <img alt="Python" src="https://img.shields.io/badge/Python-0F4C5C?style=flat-square&logo=python&logoColor=white" />
   <img alt="SQL" src="https://img.shields.io/badge/SQL-0F4C5C?style=flat-square" />
+  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-0F4C5C?style=flat-square&logo=scikitlearn&logoColor=white" />
   <img alt="Pandas" src="https://img.shields.io/badge/Pandas-146C6C?style=flat-square&logo=pandas&logoColor=white" />
   <img alt="NumPy" src="https://img.shields.io/badge/NumPy-1F6F78?style=flat-square&logo=numpy&logoColor=white" />
-  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-0F4C5C?style=flat-square&logo=scikitlearn&logoColor=white" />
   <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-146C6C?style=flat-square&logo=pytorch&logoColor=white" />
   <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-1F6F78?style=flat-square&logo=tensorflow&logoColor=white" />
   <img alt="RDKit" src="https://img.shields.io/badge/RDKit-146C6C?style=flat-square" />
